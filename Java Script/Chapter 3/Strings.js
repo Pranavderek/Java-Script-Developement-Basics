@@ -35,9 +35,19 @@ console.log("The length of the string is: "+Details.length)
 
 // Strings are immutable and string maniplication method will not change the origial string
 
+// Example of concatination
 let parks = "KBR park";
 let final = parks.concat(" In Hyderabad");
 console.log("This is my normal string: "+parks);
 console.log("This is my concatinated string: "+final);
+
+// Chat AT example and impl
+
+let cities = "This is Hyderabad and this is my professional city";
+console.log("The Charecter at index 5 is: "+cities.charAt(5));
+console.log("The Charecter at index 10 and converting to Uppercase: "+cities.charAt(10).toUpperCase());
+
+
+
 
 
